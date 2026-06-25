@@ -1,0 +1,367 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Count 4 /Kids [5 0 R 7 0 R 9 0 R 11 0 R] >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Length 1492 >>
+stream
+BT
+/F1 10 Tf
+50 760 Td
+14 TL
+(Phishing Email Analysis Report) Tj
+T*
+() Tj
+T*
+(Generated: 2026-06-22 19:26:49 UTC) Tj
+T*
+() Tj
+T*
+(Executive Summary) Tj
+T*
+() Tj
+T*
+(* Emails analyzed: 3) Tj
+T*
+(* Critical: 1) Tj
+T*
+(* High: 0) Tj
+T*
+(* Medium: 1) Tj
+T*
+(* Low: 1) Tj
+T*
+() Tj
+T*
+(Email Findings) Tj
+T*
+() Tj
+T*
+(Finding 1: Monthly Security Awareness Newsletter) Tj
+T*
+() Tj
+T*
+(* File: benign_newsletter_example.eml) Tj
+T*
+(* Sender: Security Training <newsletter@training.example>) Tj
+T*
+(* Recipient: Riley Patel <r.patel@example.com>) Tj
+T*
+(* Date: Mon, 22 Jun 2026 13:05:18 -0400) Tj
+T*
+(* Reply-To: Security Training <newsletter@training.example>) Tj
+T*
+(* Return-Path: <newsletter@training.example>) Tj
+T*
+(* Message-ID: <20260622130518.3003@training.example>) Tj
+T*
+(* Authentication-Results: mail.example.com; spf=pass smtp.mailfrom=training.example;) Tj
+T*
+(dkim=pass header.d=training.example; dmarc=pass header.from=training.example) Tj
+T*
+(* SPF: pass) Tj
+T*
+(* DKIM: pass) Tj
+T*
+(* DMARC: pass) Tj
+T*
+(* Sender/Reply-To Mismatch: False) Tj
+T*
+(* URLs: hxxps://training.example/security-awareness) Tj
+T*
+(* Attachments: None) Tj
+T*
+(* Risk Score: 0/100) Tj
+T*
+(* Severity: Low) Tj
+T*
+(* Indicators: No major indicators) Tj
+T*
+(* Recommended Action: Document the message as low risk unless additional evidence) Tj
+T*
+(appears.) Tj
+T*
+() Tj
+T*
+(MITRE ATT&CK Mapping) Tj
+T*
+() Tj
+T*
+(* No MITRE mapping triggered) Tj
+T*
+() Tj
+T*
+(Body Preview) Tj
+T*
+() Tj
+T*
+(Hello Riley,) Tj
+T*
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 4 0 R >>
+endobj
+6 0 obj
+<< /Length 1937 >>
+stream
+BT
+/F1 10 Tf
+50 760 Td
+14 TL
+() Tj
+T*
+(This month's security awareness newsletter includes tips for reporting suspicious emails) Tj
+T*
+(and using strong passwords.) Tj
+T*
+() Tj
+T*
+(Read the safe training page here:) Tj
+T*
+() Tj
+T*
+(hxxps://training.example/security-awareness) Tj
+T*
+() Tj
+T*
+(Regards,) Tj
+T*
+(Security Training Team) Tj
+T*
+() Tj
+T*
+(Finding 2: Urgent: Password Expiration Notice) Tj
+T*
+() Tj
+T*
+(* File: credential_harvest_example.eml) Tj
+T*
+(* Sender: IT Support <it-support@company-security.example>) Tj
+T*
+(* Recipient: Jordan Smith <j.smith@example.com>) Tj
+T*
+(* Date: Mon, 22 Jun 2026 09:14:22 -0400) Tj
+T*
+(* Reply-To: Support Desk <helpdesk-reset@example-login.test>) Tj
+T*
+(* Return-Path: <bounce@security-update.example>) Tj
+T*
+(* Message-ID: <20260622091422.1001@company-security.example>) Tj
+T*
+(* Authentication-Results: mail.example.com; spf=fail smtp.mailfrom=security-) Tj
+T*
+(update.example; dkim=none; dmarc=fail header.from=company-security.example) Tj
+T*
+(* SPF: fail) Tj
+T*
+(* DKIM: none) Tj
+T*
+(* DMARC: fail) Tj
+T*
+(* Sender/Reply-To Mismatch: True) Tj
+T*
+(* URLs: hxxps://login-company-security.example.verify-login.test/reset) Tj
+T*
+(* Attachments: Password_Reset_Instructions.pdf) Tj
+T*
+(* Risk Score: 100/100) Tj
+T*
+(* Severity: Critical) Tj
+T*
+(* Indicators: SPF failed, DKIM missing or none, DMARC failed, sender and reply-to domain) Tj
+T*
+(mismatch, suspicious URL indicators, social engineering language, credential harvesting) Tj
+T*
+(theme, multiple high-risk phishing indicators) Tj
+T*
+(* Recommended Action: Escalate immediately, block indicators, quarantine the email, and) Tj
+T*
+(check whether the user interacted.) Tj
+T*
+() Tj
+T*
+(MITRE ATT&CK Mapping) Tj
+T*
+() Tj
+T*
+(* Initial Access - T1566 Phishing) Tj
+T*
+(* Initial Access - T1566.002 Phishing: Spearphishing Link) Tj
+T*
+(* Credential Access - T1556 Modify Authentication Process) Tj
+T*
+() Tj
+T*
+(Body Preview) Tj
+T*
+() Tj
+T*
+ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 6 0 R >>
+endobj
+8 0 obj
+<< /Length 1876 >>
+stream
+BT
+/F1 10 Tf
+50 760 Td
+14 TL
+(Hello Jordan,) Tj
+T*
+() Tj
+T*
+(Your company password will expire today. To avoid losing access, verify your account) Tj
+T*
+(using the secure portal below:) Tj
+T*
+() Tj
+T*
+(hxxps://login-company-security.example.verify-login.test/reset) Tj
+T*
+() Tj
+T*
+(If you do not complete this action, your mailbox access may be suspended.) Tj
+T*
+() Tj
+T*
+(Regards,) Tj
+T*
+(IT Support) Tj
+T*
+() Tj
+T*
+(Finding 3: Overdue Invoice Attached) Tj
+T*
+() Tj
+T*
+(* File: invoice_attachment_example.eml) Tj
+T*
+(* Sender: Vendor Billing <billing@vendor-invoices.example>) Tj
+T*
+(* Recipient: Finance Team <finance@example.com>) Tj
+T*
+(* Date: Mon, 22 Jun 2026 10:37:41 -0400) Tj
+T*
+(* Reply-To: Accounts Payable <payments@example-vendor.test>) Tj
+T*
+(* Return-Path: <billing@vendor-invoices.example>) Tj
+T*
+(* Message-ID: <20260622103741.2002@vendor-invoices.example>) Tj
+T*
+(* Authentication-Results: mail.example.com; spf=pass smtp.mailfrom=vendor-) Tj
+T*
+(invoices.example; dkim=pass header.d=vendor-invoices.example; dmarc=pass) Tj
+T*
+(header.from=vendor-invoices.example) Tj
+T*
+(* SPF: pass) Tj
+T*
+(* DKIM: pass) Tj
+T*
+(* DMARC: pass) Tj
+T*
+(* Sender/Reply-To Mismatch: True) Tj
+T*
+(* URLs: hxxps://vendor-invoices.example/customer/invoice/2026-4451) Tj
+T*
+(* Attachments: Invoice_June_2026.xlsm) Tj
+T*
+(* Risk Score: 65/100) Tj
+T*
+(* Severity: Medium) Tj
+T*
+(* Indicators: sender and reply-to domain mismatch, risky attachment extension, social) Tj
+T*
+(engineering language) Tj
+T*
+(* Recommended Action: Review the email manually, validate sender legitimacy, and monitor) Tj
+T*
+(for similar messages.) Tj
+T*
+() Tj
+T*
+(MITRE ATT&CK Mapping) Tj
+T*
+() Tj
+T*
+(* Initial Access - T1566 Phishing) Tj
+T*
+(* Initial Access - T1566.001 Phishing: Spearphishing Attachment) Tj
+T*
+(* Execution - T1204.002 User Execution: Malicious File) Tj
+T*
+() Tj
+T*
+(Body Preview) Tj
+T*
+ET
+endstream
+endobj
+9 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 8 0 R >>
+endobj
+10 0 obj
+<< /Length 337 >>
+stream
+BT
+/F1 10 Tf
+50 760 Td
+14 TL
+() Tj
+T*
+(Hello,) Tj
+T*
+() Tj
+T*
+(Please review the attached invoice and process payment by the end of the day.) Tj
+T*
+() Tj
+T*
+(You can also view the invoice portal here:) Tj
+T*
+() Tj
+T*
+(hxxps://vendor-invoices.example/customer/invoice/2026-4451) Tj
+T*
+() Tj
+T*
+(Thank you,) Tj
+T*
+(Vendor Billing) Tj
+T*
+ET
+endstream
+endobj
+11 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 10 0 R >>
+endobj
+xref
+0 12
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000134 00000 n 
+0000000204 00000 n 
+0000001748 00000 n 
+0000001874 00000 n 
+0000003863 00000 n 
+0000003989 00000 n 
+0000005917 00000 n 
+0000006043 00000 n 
+0000006432 00000 n 
+trailer
+<< /Size 12 /Root 1 0 R >>
+startxref
+6560
+%%EOF

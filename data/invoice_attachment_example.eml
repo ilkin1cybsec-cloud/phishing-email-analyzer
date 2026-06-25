@@ -1,0 +1,34 @@
+Return-Path: <billing@vendor-invoices.example>
+Reply-To: Accounts Payable <payments@example-vendor.test>
+From: Vendor Billing <billing@vendor-invoices.example>
+To: Finance Team <finance@example.com>
+Subject: Overdue Invoice Attached
+Date: Mon, 22 Jun 2026 10:37:41 -0400
+Message-ID: <20260622103741.2002@vendor-invoices.example>
+Authentication-Results: mail.example.com; spf=pass smtp.mailfrom=vendor-invoices.example; dkim=pass header.d=vendor-invoices.example; dmarc=pass header.from=vendor-invoices.example
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="boundary-invoice-example"
+
+--boundary-invoice-example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+
+Hello,
+
+Please review the attached invoice and process payment by the end of the day.
+
+You can also view the invoice portal here:
+
+hxxps://vendor-invoices.example/customer/invoice/2026-4451
+
+Thank you,
+Vendor Billing
+
+--boundary-invoice-example
+Content-Type: application/octet-stream; name="Invoice_June_2026.xlsm"
+Content-Disposition: attachment; filename="Invoice_June_2026.xlsm"
+Content-Transfer-Encoding: base64
+
+U2FmZSBwbGFjZWhvbGRlciBtYWNybw==
+
+--boundary-invoice-example--

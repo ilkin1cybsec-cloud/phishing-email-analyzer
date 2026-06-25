@@ -1,0 +1,27 @@
+{
+  "phishing_email": {
+    "tactic": "Initial Access",
+    "technique_id": "T1566",
+    "technique": "Phishing"
+  },
+  "credential_harvesting": {
+    "tactic": "Credential Access",
+    "technique_id": "T1556",
+    "technique": "Modify Authentication Process"
+  },
+  "malicious_attachment": {
+    "tactic": "Execution",
+    "technique_id": "T1204.002",
+    "technique": "User Execution: Malicious File"
+  },
+  "link_in_email": {
+    "tactic": "Initial Access",
+    "technique_id": "T1566.002",
+    "technique": "Phishing: Spearphishing Link"
+  },
+  "attachment_in_email": {
+    "tactic": "Initial Access",
+    "technique_id": "T1566.001",
+    "technique": "Phishing: Spearphishing Attachment"
+  }
+}

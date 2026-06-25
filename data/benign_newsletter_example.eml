@@ -1,0 +1,22 @@
+Return-Path: <newsletter@training.example>
+Reply-To: Security Training <newsletter@training.example>
+From: Security Training <newsletter@training.example>
+To: Riley Patel <r.patel@example.com>
+Subject: Monthly Security Awareness Newsletter
+Date: Mon, 22 Jun 2026 13:05:18 -0400
+Message-ID: <20260622130518.3003@training.example>
+Authentication-Results: mail.example.com; spf=pass smtp.mailfrom=training.example; dkim=pass header.d=training.example; dmarc=pass header.from=training.example
+MIME-Version: 1.0
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+
+Hello Riley,
+
+This month's security awareness newsletter includes tips for reporting suspicious emails and using strong passwords.
+
+Read the safe training page here:
+
+hxxps://training.example/security-awareness
+
+Regards,
+Security Training Team
